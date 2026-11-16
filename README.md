@@ -7,6 +7,6 @@
 
 <h2>Qualifications</h2>
 
- - <b>Cybersecurity Professional Intelligence</b>
+ - <b>Professional Certificate in Cybersecurity</b>
  
 
