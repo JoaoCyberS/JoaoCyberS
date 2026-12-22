@@ -8,5 +8,5 @@
 <h2>Qualifications</h2>
 
  - <b>Professional Certificate in Cybersecurity</b>
- 
+ - <b>[Credly Badges](https://www.credly.com/users/joao-branco.e543117f)
 
